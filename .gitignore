@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# R
+.Rhistory
+.Rproj.user/
+
+# Claude
+.claude/
+
+# Node / Vite
+app/node_modules/
+app/dist/
+app/.vercel/
+
+# Python
+__pycache__/
+*.pyc
